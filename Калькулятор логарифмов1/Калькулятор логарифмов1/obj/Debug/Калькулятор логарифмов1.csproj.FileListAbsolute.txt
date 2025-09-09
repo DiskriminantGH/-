@@ -1,0 +1,14 @@
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\bin\Debug\Калькулятор логарифмов1.exe.config
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\bin\Debug\Калькулятор логарифмов1.exe
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\bin\Debug\Калькулятор логарифмов1.pdb
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.csproj.AssemblyReference.cache
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор_логарифмов1.Properties.Resources.resources
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор_логарифмов.Калькулятор.resources
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.csproj.GenerateResource.cache
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.csproj.CoreCompileInputs.cache
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.exe
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.pdb
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\bin\Debug\Калькулятор логарифмов1.exe.manifest
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\bin\Debug\Калькулятор логарифмов1.application
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.exe.manifest
+C:\Users\m58\source\repos\Калькулятор логарифмов1\Калькулятор логарифмов1\obj\Debug\Калькулятор логарифмов1.application
